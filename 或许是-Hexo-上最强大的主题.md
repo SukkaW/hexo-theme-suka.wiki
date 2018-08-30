@@ -1,3 +1,5 @@
+![](https://i.loli.net/2018/07/27/5b5b2eee0dc9b.png)
+
 > Modern · Powerful · Simple<br>
 > 现代，简介，强大
 
@@ -5,42 +7,28 @@
 
 ## Info
 
-### 官网
-
-https://theme.suka.moe
-
-### Docs
-
-https://theme.suka.moe/docs
-
-### GitHub
-
-https://github.com/
+- **官网** - https://theme.suka.moe
+- **文档** - https://theme.suka.moe/docs
+- **GitHub** - https://github.com/SukkaW/hexo-theme-suka
 
 > 来丢个 star 嘛 Nya~~
 
-### Demo
+- **预览**
+  - https://theme.suka.moe/demo 
+  > 由开发分支的每一条 commit 实时构建；如果这个 Demo 炸了，说明我的开发分支写坏了
+  - https://blog.suka.moe
+  > 我的个人博客
 
-https://blog.suka.moe
-
-https://theme.suka.moe/demo 
-
-> 由开发分支的每一条 commit 实时构建；如果这个 Demo 炸了，说明我的开发分支写坏了
-
-### Todo List
-
-https://github.com/SukkaW/hexo-theme-suka/projects/1
+- **Todo List** - https://github.com/SukkaW/hexo-theme-suka/projects/1
 
 ## Intro
 
-- **响应式设计** - 精心设计，在每一块屏幕上都没有瑕疵
-- **快速** - 在 GTmetrix 测试中获得 `Pagespeed 100%`、`YSlow 99%` 的优异成绩
+- **响应式设计** - 精心设计，在每一块屏幕上都可以获得最佳体验
+- **风格百搭** - 无论是 纯文字 还是 多图流，「Suka」都能轻松驾驭
+- **快速加载** - 在 GTmetrix 测试中获得 `Pagespeed 100%`、`YSlow 99%` 的优异成绩、静态文件支持公共 CDN
 - **内置插件** - 无需安装更多第三方插件，「Suka」主题内置二维码生成、代码高亮、本地搜索等插件
-- **风格百搭** - 无论是 纯文字 还是 多图流，「Suka」都能轻松驾驭。
 
 ## Features
-
-「Suka」主题内置了 、3 种代码高亮系统、3 种独立页面、6 种站点访问统计服务、6 种社交媒体分享方式、7 种评论系统和 138 套代码高亮主题
 
 **2 种计数服务**
 
@@ -53,7 +41,7 @@ https://github.com/SukkaW/hexo-theme-suka/projects/1
 - Google Code Prettify
 - PrismJS
 
-除内置以上代码高亮，「Suka」主题还完美兼容 Hexo 自带的 highlight.js 代码高亮
+> 除内置以上代码高亮，「Suka」主题还完美兼容 Hexo 自带的 highlight.js 代码高亮
 
 **3 种独立页面**
 
@@ -86,7 +74,7 @@ https://github.com/SukkaW/hexo-theme-suka/projects/1
 
 **7 种评论系统**
 
-- Disqus
+- Disqus（提供三种使用方式）
   - 原生 Disqus
   - 按需加载 Disqus
   - 纯静态的 Disqus 反代模式
@@ -102,3 +90,12 @@ https://github.com/SukkaW/hexo-theme-suka/projects/1
 - 83 种 highlight.js 主题
 - 24 种 PrismJS 主题
 - 31 种 Google Code Prettify 主题
+
+## Maintainer
+
+**Suka Theme** © [Sukka](https://github.com/SukkaW), Released under the [GPL-3.0](https://github.com/SukkaW/hexo-theme-suka/blob/master/LICENSE) License.<br>
+Authored and maintained by [Sukka](https://github.com/SukkaW) with help from contributors ([list](https://github.com/SukkaW/hexo-theme-suka/contributors)).
+
+## Render
+
+![](https://i.loli.net/2018/07/27/5b5b2b53359fc.png)
