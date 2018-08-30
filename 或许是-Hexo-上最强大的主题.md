@@ -27,6 +27,10 @@ https://theme.suka.moe/demo
 
 > 由开发分支的每一条 commit 实时构建；如果这个 Demo 炸了，说明我的开发分支写坏了
 
+### Todo List
+
+https://github.com/SukkaW/hexo-theme-suka/projects/1
+
 ## Intro
 
 - **响应式设计** - 精心设计，在每一块屏幕上都没有瑕疵
