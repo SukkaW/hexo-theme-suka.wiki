@@ -1,4 +1,4 @@
-> Modern · Powerful · Simple
+> Modern · Powerful · Simple<br>
 > 现代，简介，强大
 
 「Suka」，一个拥有许多强大特性的，现代、简洁的 Hexo 主题。
@@ -25,7 +25,7 @@ https://blog.suka.moe
 
 https://theme.suka.moe/demo 
 
-> 由开发分支实时构建、持续集成每一条 commit；如果这个 Demo 炸了，说明我的开发分支写炸了
+> 由开发分支的每一条 commit 实时构建；如果这个 Demo 炸了，说明我的开发分支写坏了
 
 ## Intro
 
