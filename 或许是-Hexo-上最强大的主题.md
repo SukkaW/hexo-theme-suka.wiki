@@ -1,0 +1,100 @@
+> Modern · Powerful · Simple
+> 现代，简介，强大
+
+「Suka」，一个拥有许多强大特性的，现代、简洁的 Hexo 主题。
+
+## Info
+
+### 官网
+
+https://theme.suka.moe
+
+### Docs
+
+https://theme.suka.moe/docs
+
+### GitHub
+
+https://github.com/
+
+> 来丢个 star 嘛 Nya~~
+
+### Demo
+
+https://blog.suka.moe
+
+https://theme.suka.moe/demo 
+
+> 由开发分支实时构建、持续集成每一条 commit；如果这个 Demo 炸了，说明我的开发分支写炸了
+
+## Intro
+
+- **响应式设计** - 精心设计，在每一块屏幕上都没有瑕疵
+- **快速** - 在 GTmetrix 测试中获得 `Pagespeed 100%`、`YSlow 99%` 的优异成绩
+- **内置插件** - 无需安装更多第三方插件，「Suka」主题内置二维码生成、代码高亮、本地搜索等插件
+- **风格百搭** - 无论是 纯文字 还是 多图流，「Suka」都能轻松驾驭。
+
+## Features
+
+「Suka」主题内置了 、3 种代码高亮系统、3 种独立页面、6 种站点访问统计服务、6 种社交媒体分享方式、7 种评论系统和 138 套代码高亮主题
+
+**2 种计数服务**
+
+- 不蒜子（支持初始化和 offset）
+- LeanCloud（实验性特性）
+
+**3 种代码高亮系统**
+
+- Hanabi
+- Google Code Prettify
+- PrismJS
+
+除内置以上代码高亮，「Suka」主题还完美兼容 Hexo 自带的 highlight.js 代码高亮
+
+**3 种独立页面**
+
+- 友情链接
+- 画廊
+- 标签云
+
+**6 种站点访问统计服务**
+
+- Google Analytics
+- Google Tag Manager
+- Baidu Analytics
+- CNZZ Analytics
+- Tencent Analytics
+- Tencent Mobile Analytics
+
+**6 种社交媒体分享方式**
+
+「Suka」主题支持将你的站点和文章分享到：
+
+- 微博
+- Twitter
+- Facebook
+- Google+
+- Linkedin
+- QQ
+- Telegram
+
+> 你可以配置启用以上其中几种或全部的分享方式
+
+**7 种评论系统**
+
+- Disqus
+  - 原生 Disqus
+  - 按需加载 Disqus
+  - 纯静态的 Disqus 反代模式
+- 搜狐畅言
+- 来必力
+- Gitment
+- Gitalk
+- Valine
+- WildFire
+
+**138 种  代码高亮主题**
+
+- 83 种 highlight.js 主题
+- 24 种 PrismJS 主题
+- 31 种 Google Code Prettify 主题
