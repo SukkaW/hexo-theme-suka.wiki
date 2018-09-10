@@ -7,19 +7,14 @@
 
 ## Info
 
-- **官网** - https://theme.suka.moe
-- **文档** - https://theme.suka.moe/docs
-- **GitHub** - https://github.com/SukkaW/hexo-theme-suka
+[官网](https://theme.suka.moe) · [文档](https://theme.suka.moe/docs) · [GitHub](https://github.com/SukkaW/hexo-theme-suka) · [Todo List](https://github.com/SukkaW/hexo-theme-suka/projects/1)
 
 > 来丢个 star 嘛 Nya~~
 
-- **预览**
-  - https://theme.suka.moe/demo 
-  > 由开发分支的每一条 commit 实时构建；如果这个 Demo 炸了，说明我的开发分支写坏了
-  - https://blog.suka.moe
-  > 我的个人博客
+## Demo
 
-- **Todo List** - https://github.com/SukkaW/hexo-theme-suka/projects/1
+- https://blog.suka.moe 我的个人博客
+- https://theme.suka.moe/demo 由开发分支的每一条 commit 实时构建；如果这个 Demo 炸了，说明我的开发分支写坏了
 
 ## Intro
 
@@ -96,7 +91,5 @@
 
 **Suka Theme** © [Sukka](https://github.com/SukkaW), Released under the [GPL-3.0](https://github.com/SukkaW/hexo-theme-suka/blob/master/LICENSE) License.<br>
 Authored and maintained by [Sukka](https://github.com/SukkaW) with help from contributors ([list](https://github.com/SukkaW/hexo-theme-suka/contributors)).
-
-## Render
 
 ![](https://i.loli.net/2018/07/27/5b5b2b53359fc.png)
